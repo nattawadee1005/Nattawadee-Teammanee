@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Online resume of Nattawadee Teammanee">
+  <title>Nattawadee Teammanee | Online Resume</title>
+  <style>
+    :root {
+      --pink: #d96f9a;
+      --pink-dark: #a94370;
+      --pink-light: #fff0f5;
+      --pink-mid: #f7d7e4;
+      --ink: #382b32;
+      --muted: #786a72;
+      --white: #ffffff;
+      --shadow: 0 18px 50px rgba(169, 67, 112, .12);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Aptos", "Segoe UI", Arial, sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 10% 5%, rgba(247, 215, 228, .75), transparent 28rem),
+        linear-gradient(135deg, #fff9fb 0%, #fff 55%, #fff4f8 100%);
+      line-height: 1.65;
+    }
+
+    a { color: inherit; }
+    .page { width: min(1040px, calc(100% - 36px)); margin: 42px auto; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center;
+      gap: 16px; margin-bottom: 18px; color: var(--pink-dark);
+      font-size: .88rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    .topbar span:last-child { color: var(--muted); font-weight: 500; letter-spacing: .04em; }
+    .resume {
+      overflow: hidden; background: rgba(255,255,255,.92);
+      border: 1px solid #f5dce6; border-radius: 28px; box-shadow: var(--shadow);
+    }
+    .hero {
+      position: relative; padding: 58px 64px 52px;
+      background: linear-gradient(120deg, #fbe1eb 0%, #fff1f6 58%, #fff 100%);
+      border-bottom: 1px solid #f5dce6;
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 230px; height: 230px;
+      right: 5%; top: -105px; border-radius: 50%;
+      border: 28px solid rgba(217,111,154,.10); pointer-events: none;
+    }
+    .eyebrow {
+      display: inline-block; padding: 7px 14px; border-radius: 999px;
+      color: var(--pink-dark); background: rgba(255,255,255,.75);
+      font-size: .78rem; font-weight: 700; letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      position: relative; z-index: 1; margin: 18px 0 8px;
+      font-size: clamp(2.3rem, 6vw, 4.3rem); line-height: 1.08;
+      letter-spacing: -.045em; color: #4a2c3a;
+    }
+    .subtitle { margin: 0; color: var(--pink-dark); font-size: 1.08rem; font-weight: 600; }
+    .location { margin: 13px 0 0; color: var(--muted); font-size: .95rem; }
+    .content {
+      display: grid; grid-template-columns: 1.45fr .85fr;
+      gap: 48px; padding: 48px 64px 56px;
+    }
+    section { margin: 0 0 36px; }
+    section:last-child { margin-bottom: 0; }
+    h2 {
+      display: flex; align-items: center; gap: 12px;
+      margin: 0 0 17px; color: var(--pink-dark);
+      font-size: 1.05rem; letter-spacing: .12em; text-transform: uppercase;
+    }
+    h2::after { content: ""; height: 1px; flex: 1; background: #f0d5e0; }
+    p { margin: 0; color: #5e5058; }
+    .education-card, .experience-card, .interest-card {
+      padding: 19px 21px; border: 1px solid #f3dce6;
+      border-radius: 16px; background: #fffafd;
+    }
+    .education-card strong, .experience-card strong {
+      display: block; color: #49313d; font-size: 1.02rem;
+    }
+    .small-label { display: block; margin-top: 5px; color: var(--muted); font-size: .88rem; }
+    .interest-list { display: flex; flex-wrap: wrap; gap: 9px; }
+    .interest-list span {
+      padding: 8px 12px; border-radius: 999px; background: var(--pink-light);
+      color: var(--pink-dark); font-size: .88rem; font-weight: 600;
+    }
+    .side-note {
+      padding: 22px; border-radius: 18px; background: var(--pink-light);
+      border: 1px solid #f3d4e1;
+    }
+    .side-note h3 { margin: 0 0 8px; color: var(--pink-dark); font-size: 1rem; }
+    .side-note p { font-size: .92rem; }
+    footer {
+      padding: 20px 32px; text-align: center; color: #927d87;
+      border-top: 1px solid #f5e5eb; font-size: .82rem;
+    }
+    @media (max-width: 700px) {
+      .page { width: min(100% - 20px, 560px); margin: 14px auto; }
+      .topbar { padding: 0 5px; font-size: .72rem; }
+      .hero { padding: 42px 26px 38px; }
+      .hero::after { width: 150px; height: 150px; right: -35px; top: -65px; }
+      .content { grid-template-columns: 1fr; gap: 10px; padding: 34px 26px 40px; }
+      section { margin-bottom: 30px; }
+      footer { padding: 18px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topbar">
+      <span>Personal Resume</span>
+      <span>Online Portfolio · 2026</span>
+    </div>
+
+    <article class="resume">
+      <header class="hero">
+        <span class="eyebrow">Hello, welcome to my resume</span>
+        <h1>Nattawadee<br>Teammanee</h1>
+        <p class="subtitle">University Student</p>
+        <p class="location">⌖ Bangkok, Thailand</p>
+      </header>
+
+      <div class="content">
+        <div class="main-column">
+          <section>
+            <h2>Profile Statement</h2>
+            <p>
+              I am a university student who is responsible, friendly, and eager
+              to learn new things. I enjoy developing my skills, gaining new
+              experiences, and working with others.
+            </p>
+          </section>
+
+          <section>
+            <h2>Education</h2>
+            <div class="education-card">
+              <strong>University of the Thai Chamber of Commerce</strong>
+              <span class="small-label">University Student</span>
+            </div>
+          </section>
+
+          <section>
+            <h2>Work Experience</h2>
+            <div class="experience-card">
+              <strong>Entry-Level Candidate</strong>
+              <p class="small-label">No work experience yet.</p>
+            </div>
+          </section>
+        </div>
+
+        <aside>
+          <section>
+            <h2>Interests &amp; Hobbies</h2>
+            <div class="interest-card">
+              <div class="interest-list">
+                <span>Listening to R&amp;B music</span>
+                <span>Cooking</span>
+                <span>Making desserts</span>
+              </div>
+            </div>
+          </section>
+
+          <div class="side-note">
+            <h3>A little about me</h3>
+            <p>
+              I am open to learning, exploring new opportunities, and improving
+              myself through every experience.
+            </p>
+          </div>
+        </aside>
+      </div>
+
+      <footer>
+        Thank you for visiting my online resume.
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
